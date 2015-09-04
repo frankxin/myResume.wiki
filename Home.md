@@ -30,7 +30,10 @@
 > 3. 维护几个python爬虫，用来将社交媒体数据（微信，微博）统一收集到google docs上  
 > 4. Google analytics 打点与数据收集  
 > 5. 参与部分功能设计与独立开发4个移动端活动spa模式网页（俗称H5）其中产出了一个H5Slider框架，致力于可以接到运营需求快速响应，每个H5的uv在几十万级，同时带给公司的是更多的曝光  
-> Link：https://www.yinxiang.com/events/brain/ || https://www.yinxiang.com/events/dad/ || https://www.yinxiang.com/events/foool/ || 还有一个没有链接是新年的语音贺卡，已经下线
+> Link：https://www.yinxiang.com/events/brain/  
+https://www.yinxiang.com/events/dad/  
+https://www.yinxiang.com/events/foool/  
+还有一个没有链接是新年的语音贺卡，已经下线
 
 * 2015年6月-9月 Alibaba-B2B-ICBU技术部-国际前端技术部 实习
 > 1. 国际前端技术部目前在从之前的覆盖式发布向多版本迁移，随着这个过程，也产生了很多改变，我作为一个学习者和使用者，从我的角度产出了前端开发文档  
@@ -39,7 +42,7 @@
 > 4. 总的来说从模块化到性能优化，还是在交流和学习中得以细化这些概念  
 
 * 平时喜欢做一些小东西比如http://frankxin.github.io/sitesbay/  
-www.frankxin.com，我的博客基于ghost的博客引擎，数据库之前用mongoDB，现已迁到mysql（还是sql语句更熟悉些 ==）
+www.frankxin.com ，我的博客基于ghost的博客引擎，数据库之前用mongoDB，现已迁到mysql（还是sql语句更熟悉些 ==）
 
 ###个人规划
 近期（1年以内，毕业前）

@@ -51,3 +51,4 @@ www.frankxin.com，我的博客基于ghost的博客引擎，数据库之前用mo
 愿景：做出对人们有帮助的产品
 
 ###个人知识图谱
+![知识图谱](https://raw.githubusercontent.com/frankxin/frankxin.github.io/master/img/k_s.1.0.0.png)

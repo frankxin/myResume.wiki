@@ -24,8 +24,7 @@
 * 拼单团(让我成长最快的东西)
 > 与学长一起的创业项目 *www.pindantuan.cn*，虽然css目前都已加载不全，但还可以从场景推测出当时的样子，在其中性能优化问题让我印象深刻，通过合并png做sprit减少http请求，尽可能的合并文件，对图片进行异步加载，一定程度上提升了网站的体验，写代码时与伙伴发生的代码冲突让我意识到命名空间以及避免全局变量的重要性
 
-* 2015年1月-6月在Evernote Beijing Office实习
-> 主要负责:  
+* 2015年1月-6月在Evernote Beijing Office实习 
 > 1. 和美国同事协作维护多语言官方网站，www.yinxiang.com  
 > 2. 翻译开发者网站dev.yinxiang.com  
 > 3. 维护几个python爬虫，用来将社交媒体数据（微信，微博）统一收集到google docs上  
